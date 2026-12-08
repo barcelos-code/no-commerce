@@ -1,6 +1,6 @@
 import express from "express"
 
-class Server {
+export class Server {
     private app = express()
     private port: number
 
@@ -15,5 +15,5 @@ class Server {
     }    
 }
 
-const server = new Server(3001)
+const server = new Server()
 server.start()
